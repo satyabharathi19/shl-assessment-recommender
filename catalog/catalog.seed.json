@@ -1,0 +1,136 @@
+[
+  {
+    "name": "Java 8 (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/java-8-new/",
+    "test_type": [
+      "K"
+    ],
+    "test_type_label": [
+      "Knowledge & Skills"
+    ],
+    "description": "Multi-choice test that measures the knowledge of Java class design, exceptions, generics, collections, concurrency, JDBC and Java I/O fundamentals.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration_minutes": null
+  },
+  {
+    "name": "Manual Testing (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/manual-testing-new/",
+    "test_type": [
+      "K"
+    ],
+    "test_type_label": [
+      "Knowledge & Skills"
+    ],
+    "description": "Multi-choice test that measures the knowledge of the software testing life cycle, testing tools and techniques, design of test cases and generation of test reports.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration_minutes": null
+  },
+  {
+    "name": "Spring (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/spring-new/",
+    "test_type": [
+      "K"
+    ],
+    "test_type_label": [
+      "Knowledge & Skills"
+    ],
+    "description": "Multi-choice test that measures the knowledge of Spring core, AOP, IOC container and transactions.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration_minutes": null
+  },
+  {
+    "name": "SQL (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/sql-new/",
+    "test_type": [
+      "K"
+    ],
+    "test_type_label": [
+      "Knowledge & Skills"
+    ],
+    "description": "Multi-choice test that measures the knowledge of SQL queries, data manipulation and transaction processing.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration_minutes": null
+  },
+  {
+    "name": "Marketing (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/marketing-new/",
+    "test_type": [
+      "K"
+    ],
+    "test_type_label": [
+      "Knowledge & Skills"
+    ],
+    "description": "Multi-choice test that measures the conceptual knowledge of marketing principles, market research, consumer behavior, brand management, sales management, channel management and advertisement management.",
+    "job_levels": [
+      "Graduate",
+      "Manager",
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Supervisor"
+    ],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration_minutes": null
+  },
+  {
+    "name": "Human Resources (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/human-resources-new/",
+    "test_type": [
+      "K"
+    ],
+    "test_type_label": [
+      "Knowledge & Skills"
+    ],
+    "description": "Multi-choice test that measures the candidate's knowledge and understanding of the basic concepts of Human Resources Management like planning, training and development, performance appraisal, compensation management, and organizational behavior in different organizational structures.",
+    "job_levels": [
+      "Graduate",
+      "Manager",
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Supervisor"
+    ],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration_minutes": null
+  },
+  {
+    "name": "Accounts Receivable Simulation (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/accounts-receivable-simulation-new/",
+    "test_type": [
+      "S"
+    ],
+    "test_type_label": [
+      "Simulations"
+    ],
+    "description": "Simulated data entry test that measures the ability to process receivables and invoices.",
+    "job_levels": [
+      "Entry-Level",
+      "Graduate",
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration_minutes": 8
+  }
+]
